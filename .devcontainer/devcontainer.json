@@ -1,6 +1,6 @@
 
 {
-    "name": "python-docx文档生成",
+    "name": "Python",
     "build": {
         "dockerfile": "Dockerfile"
     },
@@ -21,6 +21,6 @@
             }
         }
     },
-    "postCreateCommand": "python -m venv .venv && . .venv/bin/activate && pip install python-docx",
+    "postCreateCommand": "python -m venv .venv && . .venv/bin/activate",
     "remoteUser": "vscode"
 }
